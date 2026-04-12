@@ -6,7 +6,9 @@
     "install-all": "npm install && cd server && npm install && cd ../client && npm install",
     "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
     "build": "cd client && npm install && npm run build",
+    "render-build": "cd server && npm install && cd ../client && npm install && npm run build",
     "start": "cd server && npm start",
+    "render-start": "cd server && npm start",
     "seed": "cd server && npm run seed"
   },
   "devDependencies": {
